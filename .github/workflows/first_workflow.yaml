@@ -6,6 +6,6 @@ jobs:
    steps:
      - name: Hello Github Actions
        run: echo "This is the first workflow in github actions"
-       - name: Bye Github Actions
+     - name: Bye Github Actions
        run: echo "This is the Second workflow in github actions"
        
