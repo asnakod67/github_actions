@@ -1,0 +1,11 @@
+name: first_workflow
+on: workflow_dispatch
+jobs:
+  first_job:
+   runs-on: windows-latest
+   steps:
+     - name: Hello Github Actions
+       run: echo "This is the first workflow in github actions"
+       - name: Bye Github Actions
+       run: echo "This is the Second workflow in github actions"
+       
