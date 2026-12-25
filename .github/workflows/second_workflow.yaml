@@ -1,7 +1,8 @@
 name: Second workflow
 
-on: push
-  
+on: 
+  push:
+  workflow_dispatch:
 
 
 jobs:
