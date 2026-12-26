@@ -1,0 +1,15 @@
+name: validate workflow files
+on: push
+jobs: 
+  validate-files:
+    runs-on: Ubantu-latest
+    steps: 
+    -name: get-repo-code
+    uses: actions/checkout@v3
+
+    -name: validate html files
+    run: test -f index.html
+
+    -name: validate js file
+    run: test -f script.js
+    
