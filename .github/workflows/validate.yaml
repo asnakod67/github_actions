@@ -11,6 +11,12 @@ jobs:
       - name: get-repo-code
         uses: actions/checkout@v3
 
+      - name: Show repository files
+        run: |
+          pwd
+          ls -la
+          find . -maxdepth 3 -type f
+
       - name: validate html files
         run: test -f index.html
 
